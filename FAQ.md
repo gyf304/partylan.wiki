@@ -1,4 +1,4 @@
-# Frequently Asked Questions
+Frequently Asked Questions
 
 ## My Game does not connect
 If your game does not connect, the most common cause is that the Windows Defender Firewall is preventing the connection.
